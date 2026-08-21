@@ -2,8 +2,7 @@ const state = {
   tab: "dashboard",
   apiBase:
     localStorage.getItem("caniscare-api") ||
-    window.CANISCARE_CONFIG?.API_BASE_URL ||
-    "http://localhost:8081",
+    (typeof API_URL !== "undefined" ? API_URL : window.CANISCARE_CONFIG?.API_BASE_URL || "https://canis-care-api.onrender.com"),
   role: localStorage.getItem("caniscare-role") || "",
   dogs: [],
   vets: [],

@@ -1,3 +1,5 @@
+const API_URL = "https://canis-care-api.onrender.com";
+
 window.CANISCARE_CONFIG = {
-  API_BASE_URL: "http://localhost:8081",
+  API_BASE_URL: API_URL,
 };
